@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lomake</title>
-    <link rel="stylesheet" href="tyyli.css">
-    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div id="container">
@@ -20,20 +19,27 @@
         </header>
         <main>
             <h2>Huoltopyyntölomake</h2>
-            <form>
-                <label for="nimi">Nimi: *</label><br>
-                <input type="text" id="nimi" name="nimi" required><br>
-                <label for="sposti">Sähköposti: *</label><br>
-                <input type="email" id="sposti" name="sposti" required><br>
-                <label for="numero">Puhelinnumero: *</label><br>
-                <input type="tel" id="numero" name="numero" pattern="\+?[0-9]{1,}" required><br>
-                <label for="rekisteri">Auton rekisterinumero: *</label><br>
-                <input type="text" id="rekisteri" name="rekisteri" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" required><br>
-                <label for="kuvaus">Vian kuvaus: *</label><br>
-                <textarea rows="5" cols="50" name="kuvaus" id="kuvaus" required></textarea><br>
-                <label for="paiva">Toivottu päivämäärä: *</label><br>
-                <input type="date" id="paiva" name="paiva" required><br>
-                <label for="paiva">Soitamme takaisin vahvistaaksemme päivän.</label><br>
+            <form id="lomake">
+
+                <label for="Nimi">Nimi: *</label><br>
+                <input type="text" id="Nimi" name="Nimi" required><br>
+
+                <label for="Sahkoposti">Sähköposti: *</label><br>
+                <input type="email" id="Sahkoposti" name="Sahkoposti" required><br>
+
+                <label for="Numero">Puhelinnumero: *</label><br>
+                <input type="tel" id="Numero" name="Numero" pattern="\+?[0-9]{1,}" required><br>
+
+                <label for="Rekisterinumero">Auton rekisterinumero: *</label><br>
+                <input type="text" id="Rekisterinumero" name="Rekisterinumero" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" required><br>
+
+                <label for="Kuvaus">Vian kuvaus: *</label><br>
+                <textarea rows="5" cols="50" name="Kuvaus" id="Kuvaus" required></textarea><br>
+
+                <label for="Paiva">Toivottu päivämäärä: *</label><br>
+                <input type="date" id="Paiva" name="Paiva" required><br>
+
+                <label for="Paiva">Soitamme takaisin vahvistaaksemme päivän.</label><br>
                 <br>
                 <input type="submit" name="submit" id="lah">
             </form>

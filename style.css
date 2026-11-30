@@ -1,3 +1,5 @@
+/* */
+
 body {
     background-color: #f8f5fa;
     height: 100%;
@@ -59,4 +61,54 @@ body {
 #foot p {
     display: block;
     text-align: center;
+}
+
+main {
+    padding: 10px;
+    flex: 1;
+}
+
+/* Index */
+
+
+img {
+    border-radius: 20px;
+    max-width: 90%;
+}
+
+/* About */
+
+/* Listing */
+
+#palvelut {
+    padding: 0px;
+}
+
+#palvelut th, td {
+    border: 1px solid black;
+    padding: 4px;
+    text-align: left;
+}
+
+.hinta {
+    background-color: rgb(201, 151, 26);
+}
+
+/* Contact */
+
+#lah {
+    background-color: rgb(201, 151, 26);
+    border-radius: 10px;
+    width: 100px;
+    border: 2px solid black;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    display:block;
+}
+
+.error:empty {
+    display: none;
 }
