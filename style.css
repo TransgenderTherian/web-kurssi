@@ -1,14 +1,20 @@
 /* */
 
+:root {
+    --tausta: #f8f5fa;
+    --korostus: #c9971a;
+    --fontti: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 body {
-    background-color: #f8f5fa;
+    background-color: var(--tausta);
     height: 100%;
 }
 
 * {
     color: #301934;
     margin: 0px;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--fontti);
 }
 
 #container {
@@ -44,11 +50,10 @@ body {
 }
 
 #head nav a:hover {
-    background-color: #c9971a;
+    background-color: var(--korostus);
 }
 
 #foot {
-    background-color: #f8f5fa;
     border-bottom: solid black 1px;
     border-top: solid black 1px;
     display: flex;
@@ -91,13 +96,13 @@ img {
 }
 
 .hinta {
-    background-color: rgb(201, 151, 26);
+    background-color: var(--korostus);
 }
 
 /* Contact */
 
 #lah {
-    background-color: rgb(201, 151, 26);
+    background-color: var(--korostus);
     border-radius: 10px;
     width: 100px;
     border: 2px solid black;
