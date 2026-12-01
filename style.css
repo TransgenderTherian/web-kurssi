@@ -96,6 +96,10 @@ main {
     align-items: center;
 }
 
+main p {
+    text-align: center;
+}
+
 /* Index */
 
 
