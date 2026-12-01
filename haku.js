@@ -4,10 +4,10 @@ const palvelut = kaikkiPalvelut.querySelectorAll(".palvelu");
 const formi = document.querySelector("#formi");
 
 tila.textContent = `Näytetään ${palvelut.length}/${palvelut.length} palvelua`;
+console.log("haku");
 
 formi.addEventListener("input", (event) => {
     const text = event.target.value.toLowerCase();
-    console.log(text);
     if (text === "") {
         tila.textContent = `Näytetään ${palvelut.length}/${palvelut.length} palvelua`;
         for (const palvelu of palvelut) {
