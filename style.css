@@ -16,8 +16,9 @@
   }
 } 
 
-input[type="submit"], input[type="text"], input[type="email"], input[type="date"], input[type="tel"], textarea {
+input[type="text"], input[type="email"], input[type="date"], input[type="tel"], textarea {
     background-color: var(--tausta);
+    border: 2px solid black;
     border-radius: 5px;
     padding: 3px;
 }
@@ -135,6 +136,8 @@ main p {
     color: var(--korostus);
     font-weight: bold;
     float: right;
+    text-align: right;
+    margin-left: 20px;
 }
 
 .palvelu p {
@@ -156,15 +159,32 @@ main p {
     text-align: center
 }
 
-#lah {
+#lah, #tyhjays, #tyhjaa button {
+    margin-top: 5px;
+    background-color: var(--tausta);
     border-radius: 10px;
-    width: 100px;
+    padding: 5px;
     border: 2px solid black;
     font-weight: bold;
     &:hover {
         background-color: var(--korostus);
         color: var(--tausta);
     }
+}
+
+#tyhjaa {
+    background-color: var(--tausta);
+    margin: auto;
+}
+
+#tyhjaa div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;;
+}
+
+#tyhjaa p {
+    margin-bottom: 5px;
 }
 
 .error {

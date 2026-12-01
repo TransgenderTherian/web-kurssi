@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lomake</title>
     <link rel="stylesheet" href="style.css">
+    <script src="lomake.js" defer></script>
 </head>
 <body>
     <div id="container">
@@ -45,9 +46,18 @@
                     <p class="error" id="Paiva-error"></p>
     
                     <label for="Paiva">Soitamme takaisin vahvistaaksemme päivän.</label>
-                    <br>
+                    <div><button id="tyhjays" type="button" commandfor="tyhjaa" command="show-modal">Tyhjää lomake</button></div>
                     <div><input type="submit" name="submit" id="lah"></div>
             </form>
+            <dialog id="tyhjaa">
+                <div>
+                    <p>Tyhjää lomake?</p>
+                    <form method="dialog">
+                        <button value="kylla">Kyllä</button>
+                        <button value="ei">Ei</button>
+                    </form>
+                </div>
+            </dialog>
             <br>
             <p id="tila" role="status"></p>
         </main>
