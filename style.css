@@ -1,9 +1,23 @@
 /* */
 
 :root {
-    --tausta: #f8f5fa;
-    --korostus: #c9971a;
+    --tausta: #f7f3e8;
+    --korostus: #c8902e;
     --fontti: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --teksti: #1f3d2b;
+}
+
+@media (prefers-color-scheme: dark) { 
+:root {
+    --tausta: #0F0F0F;
+    --korostus: #9A7518;
+    --teksti: #44885f;
+    --kentat: #141414;
+  }
+} 
+
+input[type="submit"], input[type="text"], input[type="email"], input[type="date"], input[type="tel"], textarea {
+    background-color: var(--kentat);
 }
 
 body {
@@ -12,13 +26,14 @@ body {
 }
 
 * {
-    color: #301934;
+    color: var(--teksti);
     margin: 0px;
     font-family: var(--fontti);
 }
 
 #container {
     display: flex;
+    align-items: center;
     flex-direction: column;
     min-height: 100vh;
 }
@@ -27,7 +42,7 @@ body {
     background-color: rgba(0, 0, 0, 0%);
     padding: 10px;
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     flex-direction: column;
     box-shadow: rgba(25, 25, 25, 5%) 0px 5px 15px;
     gap: 5px;
@@ -35,6 +50,8 @@ body {
 
 #head nav {
     display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 3px;
     flex-wrap: wrap;
 }
@@ -44,13 +61,16 @@ body {
     border: solid 0.5px black;
     border-radius: 10px;
     text-align: center;
-    /*color: #c9971a;*/
     font-size: 15px;
     text-decoration-line: none;
+    &:hover {
+        background-color: var(--korostus);
+        color: var(--tausta)
+    }
 }
 
-#head nav a:hover {
-    background-color: var(--korostus);
+#head h1 {
+    text-align: center;
 }
 
 #foot {
@@ -71,12 +91,15 @@ body {
 main {
     padding: 10px;
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* Index */
 
 
-img {
+#kuva {
     border-radius: 20px;
     max-width: 90%;
 }
@@ -95,23 +118,35 @@ img {
     text-align: left;
 }
 
-.hinta {
-    background-color: var(--korostus);
-}
-
 /* Contact */
 
+#lomake label {
+    width: 100%;
+    text-align: center;
+    display: block;
+}
+
+#lomake div {
+    width: 100%;
+    display: block;
+    text-align: center
+}
+
 #lah {
-    background-color: var(--korostus);
     border-radius: 10px;
     width: 100px;
     border: 2px solid black;
     font-weight: bold;
+    &:hover {
+        background-color: var(--korostus);
+        color: var(--tausta);
+    }
 }
 
 .error {
     color: red;
     display:block;
+    text-align: center;
 }
 
 .error:empty {

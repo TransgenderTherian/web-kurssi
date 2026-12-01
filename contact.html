@@ -20,29 +20,36 @@
         <main>
             <h2>Huoltopyyntölomake</h2>
             <form id="lomake">
-
-                <label for="Nimi">Nimi: *</label><br>
-                <input type="text" id="Nimi" name="Nimi" required><br>
-
-                <label for="Sahkoposti">Sähköposti: *</label><br>
-                <input type="email" id="Sahkoposti" name="Sahkoposti" required><br>
-
-                <label for="Numero">Puhelinnumero: *</label><br>
-                <input type="tel" id="Numero" name="Numero" pattern="\+?[0-9]{1,}" required><br>
-
-                <label for="Rekisterinumero">Auton rekisterinumero: *</label><br>
-                <input type="text" id="Rekisterinumero" name="Rekisterinumero" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" required><br>
-
-                <label for="Kuvaus">Vian kuvaus: *</label><br>
-                <textarea rows="5" cols="50" name="Kuvaus" id="Kuvaus" required></textarea><br>
-
-                <label for="Paiva">Toivottu päivämäärä: *</label><br>
-                <input type="date" id="Paiva" name="Paiva" required><br>
-
-                <label for="Paiva">Soitamme takaisin vahvistaaksemme päivän.</label><br>
-                <br>
-                <input type="submit" name="submit" id="lah">
+                    <label for="Nimi">Nimi: *</label>
+                    <div><input type="text" id="Nimi" name="Nimi" required><br></div>
+                    <p class="error" id="Nimi-error"></p>
+    
+                    <label for="Sahkoposti">Sähköposti: *</label>
+                    <div><input type="email" id="Sahkoposti" name="Sahkoposti" required></div>
+                    <p class="error" id="Sahkoposti-error"></p>
+    
+                    <label for="Numero">Puhelinnumero: *</label>
+                    <div><input type="tel" id="Numero" name="Numero" pattern="\+?[0-9]{1,}" required></div>
+                    <p class="error" id="Numero-error"></p>
+    
+                    <label for="Rekisterinumero">Auton rekisterinumero: *</label>
+                    <div><input type="text" id="Rekisterinumero" name="Rekisterinumero" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" required></div>
+                    <p class="error" id="Rekisterinumero-error"></p>
+    
+                    <label for="Kuvaus">Vian kuvaus: *</label>
+                    <div><textarea rows="5" cols="50" name="Kuvaus" id="Kuvaus" required></textarea></div>
+                    <p class="error" id="Kuvaus-error"></p>
+    
+                    <label for="Paiva">Toivottu päivämäärä: *</label>
+                    <div><input type="date" id="Paiva" name="Paiva" required></div>
+                    <p class="error" id="Paiva-error"></p>
+    
+                    <label for="Paiva">Soitamme takaisin vahvistaaksemme päivän.</label>
+                    <br>
+                    <div><input type="submit" name="submit" id="lah"></div>
             </form>
+            <br>
+            <p id="tila" role="status"></p>
         </main>
         <footer id="foot">
             <p>Yhteystiedot:</p>
