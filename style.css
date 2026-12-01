@@ -17,7 +17,9 @@
 } 
 
 input[type="submit"], input[type="text"], input[type="email"], input[type="date"], input[type="tel"], textarea {
-    background-color: var(--kentat);
+    background-color: var(--tausta);
+    border-radius: 5px;
+    padding: 3px;
 }
 
 body {
@@ -29,6 +31,7 @@ body {
     color: var(--teksti);
     margin: 0px;
     font-family: var(--fontti);
+    box-sizing: border-box;
 }
 
 #container {
@@ -46,6 +49,7 @@ body {
     flex-direction: column;
     box-shadow: rgba(25, 25, 25, 5%) 0px 5px 15px;
     gap: 5px;
+    width: 100%;
 }
 
 #head nav {
@@ -81,6 +85,7 @@ body {
     flex-direction: column;
     justify-content: center;
     padding: 10px;
+    width: 100%;
 }
 
 #foot p {
@@ -113,12 +118,27 @@ main p {
 /* Listing */
 
 #palvelut {
-    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
 }
 
-#palvelut th, td {
-    border: 1px solid black;
-    padding: 4px;
+.palvelu {
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+}
+
+.hinta {
+    color: var(--korostus);
+    font-weight: bold;
+    float: right;
+}
+
+.palvelu p {
+    width: 100%;
     text-align: left;
 }
 
