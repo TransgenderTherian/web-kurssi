@@ -25,21 +25,10 @@
                 <input placeholder="Hae palveluita" type="text" id="haku" name="haku">
             </form>
             <br>
-            <p id="tila">Näytetään 2/2 palvelua</p>
+            <p id="tila">Näytetään 0/0 palvelua</p>
             <br>
             <div id="palvelut">
-                <article class="palvelu">
-                    <h3>Renkaanvaihto</h3>
-                    <p>Vaihdamme renkaasi<span class="hinta">10.00e</span></p>
-                </article>
-                <article class="palvelu">
-                    <h3>Katsastuskuntoon laittaminen</h3>
-                    <p>Laitamme autosi katsastuskuntoon<span class="hinta">50.00e</span></p>
-                </article>
-                <article class="palvelu">
-                    <h3>Ikkunanvaihto</h3>
-                    <p>Vaihdamme ikkunasi<span class="hinta">10.00e</span></p>
-                </article>
+                
             </div>
         </main>
         <footer id="foot">
@@ -47,6 +36,15 @@
             <p>Puhelin nro: 045 932 202</p>
             <p>Sähköposti: pertti.hakola@gmail.com</p>
         </footer>
+
+        <template id="palvelu-template">
+            <article class="palvelu">
+                <h3></h3>
+                <p class="kuvaus"></p>
+                <p class="kesto"></p>
+                <p class="hinta"></p>
+            </article>
+        </template>
     </div>
 </body>
 </html>

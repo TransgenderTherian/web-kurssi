@@ -59,7 +59,7 @@ form.addEventListener("submit", (event) => {
     else {
         localStorage.removeItem("hakola");
         form.reset();
-        tila.textContent = `Pyyntösi on lähetty!`;
+        tila.textContent = `Pyyntösi on lähetetty!`;
     }
 });
 
