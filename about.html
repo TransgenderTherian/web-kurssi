@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aukioloajat</title>
     <link rel="stylesheet" href="style.css">
+    <script src="auki.js" defer></script>
 </head>
 <body>
     <div id="container">
@@ -19,15 +20,13 @@
         </header>
         <main>
             <h2>Aukioloajat</h2>
-            <p>Autokorjaamo Hakola on auki seuraavina päivinä:</p>
-            <ul>
-                <li>Maanantai</li>
-                <li>Tiistai</li>
-                <li>Keskiviikko</li>
-                <li>Torstai</li>
-                <li>Perjantai</li>
-                <li>Lauantai: Sopimuksen mukaan</li>
-            </ul>
+            <br>
+            <p role="status" id="tila"></p>
+            <p id="auki">Autokorjaamo Hakola on auki seuraavina päivinä:</p>
+            <br>
+            <div id="aukioloajat">
+                
+            </div>
         </main>
         <footer id="foot">
             <p>Yhteystiedot:</p>

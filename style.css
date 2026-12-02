@@ -5,6 +5,7 @@
     --korostus: #c8902e;
     --fontti: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     --teksti: #1f3d2b;
+    --virhe_tausta: rgb(121, 0, 0);
 }
 
 @media (prefers-color-scheme: dark) { 
@@ -106,6 +107,10 @@ main p {
     text-align: center;
 }
 
+*[aria-busy="true"] {
+    opacity: 0.4;
+}
+
 /* Index */
 
 
@@ -115,6 +120,10 @@ main p {
 }
 
 /* About */
+
+#aukioloajat {
+    text-align: center;
+}
 
 /* Listing */
 
@@ -146,6 +155,13 @@ main p {
     text-align: left;
 }
 
+.virhe {
+    color: white;
+    background-color: var(--virhe_tausta);
+    padding: 10px;
+    border-radius: 5px;
+}
+
 /* Contact */
 
 #lomake label {
@@ -160,7 +176,7 @@ main p {
     text-align: center
 }
 
-#lah, #tyhjays, #tyhjaa button {
+#lah, #tyhjays, #tyhjaa button, #lisaa {
     margin-top: 5px;
     background-color: var(--tausta);
     border-radius: 10px;
