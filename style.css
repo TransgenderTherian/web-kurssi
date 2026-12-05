@@ -2,10 +2,13 @@
 
 :root {
     --tausta: #f7f3e8;
-    --korostus: #c8902e;
+    --korostus: #89621F;
     --fontti: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     --teksti: #1f3d2b;
     --virhe_tausta: rgb(121, 0, 0);
+    --palvelut_vali: 5px;
+    --nav_vali: 3px;
+    --head_vali: 5px;
 }
 
 @media (prefers-color-scheme: dark) { 
@@ -27,6 +30,7 @@ input[type="text"], input[type="email"], input[type="date"], input[type="tel"], 
 body {
     background-color: var(--tausta);
     height: 100%;
+    width: 100%;
 }
 
 * {
@@ -41,6 +45,7 @@ body {
     align-items: center;
     flex-direction: column;
     min-height: 100vh;
+    width: 100%;
 }
 
 #head {
@@ -50,7 +55,7 @@ body {
     align-items: center;
     flex-direction: column;
     box-shadow: rgba(25, 25, 25, 5%) 0px 5px 15px;
-    gap: 5px;
+    gap: var(--head_vali);
     width: 100%;
 }
 
@@ -58,7 +63,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 3px;
+    gap: var(--nav_vali);
     flex-wrap: wrap;
 }
 
@@ -103,8 +108,16 @@ main {
     align-items: center;
 }
 
-main p {
+h1, h2, h3 {
     text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+label {
+    text-align: center
 }
 
 *[aria-busy="true"] {
@@ -133,7 +146,7 @@ main p {
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 0.25rem;
+    gap: var(--palvelut_vali);
 }
 
 .palvelu {
@@ -155,6 +168,10 @@ main p {
     text-align: left;
 }
 
+.palvelu h3 {
+    text-align: left;
+}
+
 .virhe {
     color: white;
     background-color: var(--virhe_tausta);
@@ -164,16 +181,10 @@ main p {
 
 /* Contact */
 
-#lomake label {
-    width: 100%;
-    text-align: center;
-    display: block;
-}
-
-#lomake div {
-    width: 100%;
-    display: block;
-    text-align: center
+#lomake {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 #lah, #tyhjays, #tyhjaa button, #lisaa {

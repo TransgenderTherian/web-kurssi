@@ -14,12 +14,13 @@ const inputs = form.querySelectorAll("input, textarea");
 function showError(input, message) {
     const label = form.querySelector(`#${input.id}-error`);
     label.textContent = messageFor(input);
-    label.setAttribute("aria-invalid", "true");
+    input.setAttribute("aria-invalid", "true");
 }
 
 function clearError(input) {
     const label = form.querySelector(`#${input.id}-error`)
     label.textContent = "";
+    input.removeAttribute("aria-invalid");
 }
 
 function messageFor(input) {
@@ -59,6 +60,11 @@ form.addEventListener("submit", (event) => {
     else {
         localStorage.removeItem("hakola");
         form.reset();
+        for (const input of inputs) {
+            if (input.getAttribute("aria-invalid")) {
+                clearError(input);
+            }
+        }
         tila.textContent = `Pyyntösi on lähetetty!`;
     }
 });
@@ -77,6 +83,11 @@ form.addEventListener("input", (event) => {
 tyhjaa.addEventListener("close", (event) => {
     if (tyhjaa.returnValue === "kylla") {
         form.reset();
+        for (const input of inputs) {
+            if (input.getAttribute("aria-invalid")) {
+                clearError(input);
+            }
+        }
         localStorage.removeItem("hakola");
     }
 })

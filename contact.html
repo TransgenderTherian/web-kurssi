@@ -20,34 +20,35 @@
         </header>
         <main>
             <h2>Huoltopyyntölomake</h2>
+            <br>
             <form id="lomake">
                     <label for="Nimi">Nimi: *</label>
-                    <div><input type="text" id="Nimi" name="Nimi" aria-describedby="Nimi-error" required><br></div>
+                    <input type="text" id="Nimi" name="Nimi" aria-describedby="Nimi-error" required>
                     <p class="error" id="Nimi-error"></p>
     
                     <label for="Sahkoposti">Sähköposti: *</label>
-                    <div><input type="email" id="Sahkoposti" name="Sahkoposti" aria-describedby="Sahkoposti-error" required></div>
+                    <input type="email" id="Sahkoposti" name="Sahkoposti" aria-describedby="Sahkoposti-error" required>
                     <p class="error" id="Sahkoposti-error"></p>
     
                     <label for="Numero">Puhelinnumero: *</label>
-                    <div><input type="tel" id="Numero" name="Numero" pattern="\+?[0-9]{1,}" aria-describedby="Numero-error" required></div>
+                    <input type="tel" id="Numero" name="Numero" pattern="\+?[0-9]{1,}" aria-describedby="Numero-error" required>
                     <p class="error" id="Numero-error"></p>
     
                     <label for="Rekisterinumero">Auton rekisterinumero: *</label>
-                    <div><input type="text" id="Rekisterinumero" name="Rekisterinumero" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" aria-describedby="Rekisterinumero-error" required></div>
+                    <input type="text" id="Rekisterinumero" name="Rekisterinumero" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" aria-describedby="Rekisterinumero-error" required>
                     <p class="error" id="Rekisterinumero-error"></p>
     
                     <label for="Kuvaus">Vian kuvaus: *</label>
-                    <div><textarea rows="5" cols="50" name="Kuvaus" id="Kuvaus" aria-describedby="Kuvaus-error" required></textarea></div>
+                    <textarea rows="5" cols="30" name="Kuvaus" id="Kuvaus" aria-describedby="Kuvaus-error" required></textarea>
                     <p class="error" id="Kuvaus-error"></p>
     
                     <label for="Paiva">Toivottu päivämäärä: *</label>
-                    <div><input type="date" id="Paiva" name="Paiva" required></div>
+                    <input type="date" id="Paiva" name="Paiva" required>
                     <p class="error" id="Paiva-error"></p>
     
                     <label for="Paiva">Soitamme takaisin vahvistaaksemme päivän.</label>
-                    <div><button id="tyhjays" type="button" commandfor="tyhjaa" command="show-modal">Tyhjää lomake</button></div>
-                    <div><input type="submit" name="submit" id="lah"></div>
+                    <button id="tyhjays" type="button" commandfor="tyhjaa" command="show-modal">Tyhjää lomake</button>
+                    <input type="submit" name="submit" id="lah">
             </form>
             <dialog id="tyhjaa">
                 <div>
