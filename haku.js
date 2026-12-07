@@ -11,6 +11,13 @@ const euros = new Intl.NumberFormat("en-FI", {style: "currency", currency: "EUR"
 
 const TEST = "";
 
+formi.classList.remove("no-js");
+tila.classList.remove("no-js");
+
+formi.addEventListener("submit", (event) => {
+    event.preventDefault();
+});
+
 function naytaTila(teksti, virhe = false) {
     tila.textContent = teksti;
     tila.classList.toggle("virhe", virhe);

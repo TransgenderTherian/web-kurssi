@@ -141,6 +141,10 @@ summary {
     font-weight: bold;
 }
 
+.no-js {
+    display: none;
+}
+
 /* Index */
 
 
@@ -195,6 +199,10 @@ summary {
     background-color: var(--virhe_tausta);
     padding: 10px;
     border-radius: 5px;
+}
+
+#formi, #tila, #palvelut {
+    margin-top: 10px;
 }
 
 /* Contact */
