@@ -1,0 +1,4 @@
+User-agent: * 
+Disallow: /
+Allow: / 
+Sitemap: https://transgendertherian.github.io/web-kurssi/sitemap.xml

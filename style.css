@@ -22,7 +22,9 @@
 } 
 
 @media (prefers-reduced-motion: reduce) {
-
+    *, *::after, *::before {
+        scroll-behavior: auto !important;
+    }
 }
 
 input[type="text"], input[type="email"], input[type="date"], input[type="tel"], textarea {

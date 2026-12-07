@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 | Autokorjaamo Hakola</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="favicon.png">
+    <style>
+        :root {
+            --tausta: #f7f3e8;
+            --korostus: #89621F;
+            --fontti: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --teksti: #1f3d2b;
+            font-size: 1.1rem;
+        }
+        @media (prefers-color-scheme: dark) { 
+            :root {
+                --tausta: #0F0F0F;
+                --korostus: #9A7518;
+                --teksti: #44885f;
+            }
+        } 
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+        }
+        body {
+            padding: 0px;
+            background-color: var(--tausta);
+            color: var(--teksti);
+            font-family: var(--fontti);
+            text-align: center;
+        }
+        h1 {
+            font-size: 4rem;
+        }
+        a {
+            color: var(--teksti);
+            text-decoration: none;
+            &:hover {
+                color: var(--korostus);
+            }
+        }
+        nav {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>404</h1>
+    <p>Sivua ei löytynyt</p>
+    <br>
+    <nav>
+        <a href="https://transgendertherian.github.io/web-kurssi/index.html">Pääsivu</a>
+        <a href="https://transgendertherian.github.io/web-kurssi/about.html">Aukioloajat</a>
+        <a href="https://transgendertherian.github.io/web-kurssi/listing.html">Palvelut ja hinnoittelu</a>
+        <a href="https://transgendertherian.github.io/web-kurssi/contact.html">Huoltopyyntö</a>
+    </nav>
+</body>
+</html>
