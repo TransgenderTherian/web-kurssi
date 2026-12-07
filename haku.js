@@ -47,7 +47,7 @@ async function haeU(url, kerrat = 3) {
 let seurv = null;
 
 async function haeJSON() {
-    const res = await fetch(aURL("/items?customer", {limit: 3, cursor: seurv})); 
+    const res = await fetch(aURL("/items?customer", {limit: 3, cursor: seurv, lang: "fi"})); 
     if (!res.ok) {
         const body = await res.json().catch(() => ({}));
         const error = new Error(body.error ?? `HTTP ${res.status}`);
