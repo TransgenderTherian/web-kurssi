@@ -59,13 +59,15 @@ form.addEventListener("submit", (event) => {
     }
     else {
         localStorage.removeItem("hakola");
+        const data = Object.fromEntries(new FormData(form));
         form.reset();
         for (const input of inputs) {
             if (input.getAttribute("aria-invalid")) {
                 clearError(input);
             }
         }
-        tila.textContent = `Pyyntösi on lähetetty!`;
+        console.log(data);
+        tila.textContent = `Kiitos pyynnöstäsi ${data.Nimi}!`;
     }
 });
 
