@@ -9,6 +9,7 @@
     --palvelut_vali: 5px;
     --nav_vali: 3px;
     --head_vali: 5px;
+    --reunan_koko: 1px;
 }
 
 @media (prefers-color-scheme: dark) { 
@@ -20,9 +21,13 @@
   }
 } 
 
+@media (prefers-reduced-motion: reduce) {
+
+}
+
 input[type="text"], input[type="email"], input[type="date"], input[type="tel"], textarea {
     background-color: var(--tausta);
-    border: 2px solid black;
+    border: var(--reunan_koko) solid black;
     border-radius: 5px;
     padding: 3px;
 }
@@ -69,7 +74,7 @@ body {
 
 #head nav a {
     padding: 5px;
-    border: solid 0.5px black;
+    border: var(--reunan_koko) solid black;
     border-radius: 10px;
     text-align: center;
     font-size: 15px;
@@ -124,12 +129,23 @@ label {
     opacity: 0.4;
 }
 
+details {
+    border: var(--reunan_koko) black solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+summary {
+    font-weight: bold;
+}
+
 /* Index */
 
 
 #kuva {
     border-radius: 20px;
     max-width: 90%;
+    object-fit: cover;
 }
 
 /* About */
@@ -150,7 +166,7 @@ label {
 }
 
 .palvelu {
-    border: 2px solid black;
+    border: var(--reunan_koko) solid black;
     border-radius: 10px;
     padding: 10px;
 }
@@ -192,7 +208,7 @@ label {
     background-color: var(--tausta);
     border-radius: 10px;
     padding: 5px;
-    border: 2px solid black;
+    border: var(--reunan_koko) solid black;
     font-weight: bold;
     &:hover {
         background-color: var(--korostus);

@@ -59,6 +59,7 @@ async function hae() {
     lista.setAttribute("aria-busy", "true");
     try {
         const res = await haeU();
+        lista.replaceChildren();
         if (res.hours == null || res.hours.length === 0) {
             naytaTila("Aukioloaikoja ei ole :(");
         }

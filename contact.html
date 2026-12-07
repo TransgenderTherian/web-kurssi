@@ -21,34 +21,43 @@
         <main>
             <h2>Huoltopyyntölomake</h2>
             <br>
+            <details>
+                <summary>Muita tapoja lähettää lomake</summary>
+                <p>Lomakkeen voi myös lähettää:</p>
+                <ul>
+                    <li>Sähköpostitse</li>
+                    <li>Puhelinviestillä</li>
+                </ul>
+            </details>
+            <br>
             <form id="lomake">
-                    <label for="Nimi">Nimi: *</label>
-                    <input type="text" id="Nimi" name="Nimi" aria-describedby="Nimi-error" required>
-                    <p class="error" id="Nimi-error"></p>
-    
-                    <label for="Sahkoposti">Sähköposti: *</label>
-                    <input type="email" id="Sahkoposti" name="Sahkoposti" aria-describedby="Sahkoposti-error" required>
-                    <p class="error" id="Sahkoposti-error"></p>
-    
-                    <label for="Numero">Puhelinnumero: *</label>
-                    <input type="tel" id="Numero" name="Numero" pattern="\+?[0-9]{1,}" aria-describedby="Numero-error" required>
-                    <p class="error" id="Numero-error"></p>
-    
-                    <label for="Rekisterinumero">Auton rekisterinumero: *</label>
-                    <input type="text" id="Rekisterinumero" name="Rekisterinumero" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" aria-describedby="Rekisterinumero-error" required>
-                    <p class="error" id="Rekisterinumero-error"></p>
-    
-                    <label for="Kuvaus">Vian kuvaus: *</label>
-                    <textarea rows="5" cols="30" name="Kuvaus" id="Kuvaus" aria-describedby="Kuvaus-error" required></textarea>
-                    <p class="error" id="Kuvaus-error"></p>
-    
-                    <label for="Paiva">Toivottu päivämäärä: *</label>
-                    <input type="date" id="Paiva" name="Paiva" required>
-                    <p class="error" id="Paiva-error"></p>
-    
-                    <label for="Paiva">Soitamme takaisin vahvistaaksemme päivän.</label>
-                    <button id="tyhjays" type="button" commandfor="tyhjaa" command="show-modal">Tyhjää lomake</button>
-                    <input type="submit" name="submit" id="lah">
+                <label for="Nimi">Nimi: *</label>
+                <input type="text" id="Nimi" name="Nimi" aria-describedby="Nimi-error" required>
+                <p class="error" id="Nimi-error"></p>
+
+                <label for="Sahkoposti">Sähköposti: *</label>
+                <input type="email" id="Sahkoposti" name="Sahkoposti" aria-describedby="Sahkoposti-error" required>
+                <p class="error" id="Sahkoposti-error"></p>
+
+                <label for="Numero">Puhelinnumero: *</label>
+                <input type="tel" id="Numero" name="Numero" pattern="\+?[0-9]{1,}" aria-describedby="Numero-error" required>
+                <p class="error" id="Numero-error"></p>
+
+                <label for="Rekisterinumero">Auton rekisterinumero: *</label>
+                <input type="text" id="Rekisterinumero" name="Rekisterinumero" pattern="[A-ZÖÄÅ]{2,3}-[1-9][0-9]{0,2}" aria-describedby="Rekisterinumero-error" required>
+                <p class="error" id="Rekisterinumero-error"></p>
+
+                <label for="Kuvaus">Vian kuvaus: *</label>
+                <textarea rows="5" cols="30" name="Kuvaus" id="Kuvaus" aria-describedby="Kuvaus-error" required></textarea>
+                <p class="error" id="Kuvaus-error"></p>
+
+                <label for="Paiva">Toivottu päivämäärä: *</label>
+                <input type="date" id="Paiva" name="Paiva" required>
+                <p class="error" id="Paiva-error"></p>
+
+                <label for="Paiva">Soitamme takaisin vahvistaaksemme päivän.</label>
+                <button id="tyhjays" type="button" commandfor="tyhjaa" command="show-modal">Tyhjää lomake</button>
+                <input type="submit" name="submit" id="lah">
             </form>
             <dialog id="tyhjaa">
                 <div>
