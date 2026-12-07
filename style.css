@@ -203,6 +203,11 @@ summary {
     align-items: center;
 }
 
+input[type="text"], input[type="email"], input[type="tel"], textarea {
+    width: 260px;
+    max-width: 90%;
+}
+
 #lah, #tyhjays, #tyhjaa button, #lisaa {
     margin-top: 5px;
     background-color: var(--tausta);
