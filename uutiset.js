@@ -12,11 +12,13 @@ const euros = new Intl.NumberFormat("en-FI", {style: "currency", currency: "EUR"
 const TEST = "";
 console.log("k")
 
-const data = JSON.parse(localStorage.getItem("uutiset"));
+let luetut = {luetut: []};
+const data = JSON.parse(localStorage.getItem("luetut"));
 if (data) {
-    for (const e of Object.entries(data).luetut) {
-        console.log(e);
+    for (id of data.luetut) {
+        luetut.luetut.push(id);
     }
+    console.log(luetut);
 }
 
 function naytaTila(teksti, virhe = false) {
@@ -66,21 +68,30 @@ async function haeJSON() {
     return res.json();
 }
 
+function paiva(jono) {
+  const [vuosi, kuukausi, paiva] = jono.split('-');
+  return `${Number(paiva)}.${Number(kuukausi)}.${vuosi}`;
+}
+
 function teeUutinen(item) {
-    console.log(item);
     const uutinen = temp.content.firstElementChild.cloneNode(true);
     uutinen.setAttribute("data-id", item.id);
-    uutinen.querySelector("h3").textContent = item.title;
-    uutinen.querySelector(".paivanmaara").textContent = "";
+    uutinen.querySelector("h4").textContent = item.title;
+    uutinen.querySelector(".paivanmaara").textContent = paiva(item.date);
     uutinen.querySelector(".teksti").textContent = item.text;
+    if (luetut.luetut.includes(item.id)) {
+        uutinen.setAttribute("data-read", "true");
+    }
     uutinen.querySelector(".uutisNappi").addEventListener("click", () => {
-        uutinen.classList.add("luettu");
+        uutinen.setAttribute("data-read", "true");
+        luetut.luetut.push(item.id)
+        localStorage.setItem("luetut", JSON.stringify(luetut))
     })
     return uutinen;
 }
 
 async function hae(seuraava = false) {
-    naytaTila("Haetaan palveluita");
+    naytaTila("Haetaan uutisia");
     if (!seuraava) {
         uutiset.replaceChildren()
     }
@@ -91,6 +102,7 @@ async function hae(seuraava = false) {
             naytaTila("Uutisia ei ole.");
         }
         else {
+            tila.hidden = true;
             for (const item of res.items) {
                 const d = teeUutinen(item);
                 uutiset.appendChild(d);

@@ -154,8 +154,8 @@ summary {
     object-fit: cover;
 }
 
-.luettu {
-    opacity: 50%;
+*[data-read="true"] {
+    opacity: 67%;
 }
 
 .uutinen {
@@ -163,8 +163,22 @@ summary {
     flex-direction: column;
     align-items: center;
     border: var(--reunan_koko) solid black;
-    gap: (--nav_vali);
     border-radius: 4px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.uutisNappi {
+    margin-top: 10px;
+    background-color: var(--tausta);
+    border-radius: 10px;
+    padding: 5px;
+    border: var(--reunan_koko) solid black;
+    font-weight: bold;
+    &:hover {
+        background-color: var(--korostus);
+        color: var(--tausta);
+    }
 }
 
 /* About */
