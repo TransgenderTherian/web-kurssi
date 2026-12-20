@@ -16,6 +16,12 @@ Autokorjaamo, joka tarjoaa palveluita kauhavalla.
 ### 1. Yhteystiedot ja aukioloajat (Vakavuus 2)
 Etusivulla olevat yhteystiedot ja aukioloajat eivät lataudu.
 
+### 2. Lomakkeen kentät (Vakavuus 2)
+Lomakkeen kenttien labeleissä ei kerrota että ne ovat pakollisia vaikka ne ovat.
+
+### 3. Lomake (Vakavuus 1)
+Lomake ei tyhjää kenttiä lomakkeen lähettämisen jälkeen.
+
 ## Mikä toimii
 - Asettelu ja navigointi
 - Tuotteiden listaus ja suodatus

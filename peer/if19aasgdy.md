@@ -11,6 +11,17 @@ Vuokrattavia rantasaunoja.
 4. Kysy: tehty, 0:02. Lomake toimii.
 5. Puhelimella: tehty, 0:02. Sivusto toimi puhelimella kuten kuuluikin.
 
+## Löydökset
+
+### 1. Navigaatio (Vakavuus 1)
+Navigaatio linkkien listassa on pisteet näkyvissä.
+
+### 2. Saunojen suodatus (Vakavuus 1)
+Suodatus napissa lukee "Isot ryhmät (6-10 hlö)" ja se näyttää saunan, jonka enimmäis henkilömäärä on 12.
+
+### 3. Aukioloajat (Vakavuus 1)
+Ylätunnisteessa olevassa popoverissa lukee että on auki joka päivä, mutta yhteystiedot sivustolla lukee vain iltavuorot.
+
 ## Mikä toimii
 - Asettelu ja navigointi
 - Tuotteiden listaus ja suodatus
