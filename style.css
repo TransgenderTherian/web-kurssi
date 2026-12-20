@@ -11,6 +11,7 @@
     --head_vali: 5px;
     --reunan_koko: 1px;
     --virhe-teksti: rgb(175, 0, 0);
+    --reunan_vari: black;
 }
 
 @media (prefers-color-scheme: dark) { 
@@ -20,6 +21,7 @@
     --teksti: #44885f;
     --kentat: #141414;
     --virhe-teksti: rgb(225, 0, 0);
+    --reunan_vari: var(--teksti);
   }
 } 
 
@@ -31,7 +33,7 @@
 
 input[type="text"], input[type="email"], input[type="date"], input[type="tel"], textarea {
     background-color: var(--tausta);
-    border: var(--reunan_koko) solid black;
+    border: var(--reunan_koko) solid var(--reunan_vari);
     border-radius: 5px;
     padding: 3px;
 }
@@ -79,7 +81,7 @@ body {
 
 #head nav a {
     padding: 5px;
-    border: var(--reunan_koko) solid black;
+    border: var(--reunan_koko) solid var(--reunan_vari);
     border-radius: 10px;
     text-align: center;
     font-size: 15px;
@@ -135,7 +137,7 @@ label {
 }
 
 details {
-    border: var(--reunan_koko) black solid;
+    border: var(--reunan_koko) var(--reunan_vari) solid;
     border-radius: 5px;
     padding: 5px;
 }
@@ -165,7 +167,7 @@ summary {
     display: flex;
     flex-direction: column;
     align-items: center;
-    border: var(--reunan_koko) solid black;
+    border: var(--reunan_koko) solid var(--reunan_vari);
     border-radius: 4px;
     margin-bottom: 10px;
     padding: 10px;
@@ -176,7 +178,7 @@ summary {
     background-color: var(--tausta);
     border-radius: 10px;
     padding: 5px;
-    border: var(--reunan_koko) solid black;
+    border: var(--reunan_koko) solid var(--reunan_vari);
     font-weight: bold;
     &:hover {
         background-color: var(--korostus);
@@ -202,7 +204,7 @@ summary {
 }
 
 .palvelu {
-    border: var(--reunan_koko) solid black;
+    border: var(--reunan_koko) solid var(--reunan_vari);
     border-radius: 10px;
     padding: 10px;
 }
@@ -253,7 +255,7 @@ input[type="text"], input[type="email"], input[type="tel"], textarea {
     background-color: var(--tausta);
     border-radius: 10px;
     padding: 5px;
-    border: var(--reunan_koko) solid black;
+    border: var(--reunan_koko) solid var(--reunan_vari);
     font-weight: bold;
     &:hover {
         background-color: var(--korostus);
